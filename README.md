@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**GRamasike/GRamasike** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I'm [Gomolemo Ramasike]
 
-Here are some ideas to get you started:
+IT professional transitioning into Data & SQL Development, with a background 
+in Batch Processing Administration and Monitoring & Evaluation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- **Databases:** SSMS, Snowflake, Databricks
+- **Languages:** SQL, SAS
+- **Cloud:** Microsoft Azure (AZ-900, AI-900)
+- **Reporting:** Excel, Google Sheets
+- **Workflow:** ITIL Foundation
+
+## 📂 What You'll Find Here
+- SQL queries and scripts
+- Data cleaning projects
+- Reporting and dashboard projects
+- Automation scripts
+
+## 📜 Certifications
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- ITIL Foundation Certificate in IT Service Management
+
+## 🎓 Education
+- BSc Information Technology
+
+## 📌 Currently
+Building personal data projects and actively transitioning into 
+Data Analyst and SQL Developer roles.
