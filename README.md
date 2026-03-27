@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# I'm [Gomolemo Ramasike]
+# I'm Gomolemo Ramasike
 
 IT professional transitioning into Data & SQL Development, with a background 
 in Batch Processing Administration and Monitoring & Evaluation.
